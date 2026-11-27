@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="400" viewBox="0 0 560 400" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14223b"/>
+      <stop offset="1" stop-color="#0d172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="400" rx="18" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="559" height="399" rx="17.5" fill="none" stroke="#25395a"/>
+  <!-- top bar -->
+  <circle cx="24" cy="24" r="5" fill="#ec5b5b"/>
+  <circle cx="40" cy="24" r="5" fill="#f0b43c"/>
+  <circle cx="56" cy="24" r="5" fill="#19b88a"/>
+  <text x="78" y="29" font-size="13" fill="#93a3bd" font-weight="600">Handicap asiatique · Football</text>
+  <rect x="452" y="13" width="88" height="22" rx="11" fill="#19b88a" fill-opacity=".16"/>
+  <circle cx="466" cy="24" r="4" fill="#19b88a"/>
+  <text x="476" y="28.5" font-size="11.5" fill="#5fe0b8" font-weight="700">EN DIRECT</text>
+  <line x1="0" y1="48" x2="560" y2="48" stroke="#25395a"/>
+  <!-- column heads -->
+  <g font-size="11" fill="#6f81a0" font-weight="700" letter-spacing=".06em">
+    <text x="24" y="72">MATCH</text>
+    <text x="250" y="72">HDP</text>
+    <text x="318" y="72">1</text>
+    <text x="378" y="72">2</text>
+    <text x="436" y="72">O/U</text>
+    <text x="496" y="72">+ / −</text>
+  </g>
+  <!-- row 1 -->
+  <g>
+    <rect x="12" y="86" width="536" height="62" rx="10" fill="#111d33"/>
+    <text x="24" y="112" font-size="14" fill="#e8edf5" font-weight="700">Lions FC</text>
+    <text x="24" y="134" font-size="14" fill="#c3cdde">Tigers FC</text>
+    <text x="250" y="124" font-size="14" fill="#f0b43c" font-weight="700" font-family="JetBrains Mono, Menlo, monospace">−0.25</text>
+    <rect x="302" y="104" width="48" height="28" rx="7" fill="#19b88a" fill-opacity=".18" stroke="#19b88a"/>
+    <text x="326" y="123" font-size="13.5" fill="#e8edf5" text-anchor="middle" font-weight="700" font-family="JetBrains Mono, Menlo, monospace">1.94</text>
+    <rect x="362" y="104" width="48" height="28" rx="7" fill="#1a2944"/>
+    <text x="386" y="123" font-size="13.5" fill="#e8edf5" text-anchor="middle" font-family="JetBrains Mono, Menlo, monospace">1.96</text>
+    <text x="436" y="124" font-size="13.5" fill="#c3cdde" font-family="JetBrains Mono, Menlo, monospace">2.5</text>
+    <text x="496" y="124" font-size="13.5" fill="#5fe0b8" font-family="JetBrains Mono, Menlo, monospace">▲ 1.91</text>
+  </g>
+  <!-- row 2 -->
+  <g>
+    <rect x="12" y="156" width="536" height="62" rx="10" fill="#111d33"/>
+    <text x="24" y="182" font-size="14" fill="#e8edf5" font-weight="700">Dragons</text>
+    <text x="24" y="204" font-size="14" fill="#c3cdde">Phoenix United</text>
+    <text x="250" y="194" font-size="14" fill="#f0b43c" font-weight="700" font-family="JetBrains Mono, Menlo, monospace">−0.75</text>
+    <rect x="302" y="174" width="48" height="28" rx="7" fill="#1a2944"/>
+    <text x="326" y="193" font-size="13.5" fill="#e8edf5" text-anchor="middle" font-family="JetBrains Mono, Menlo, monospace">2.02</text>
+    <rect x="362" y="174" width="48" height="28" rx="7" fill="#1a2944"/>
+    <text x="386" y="193" font-size="13.5" fill="#e8edf5" text-anchor="middle" font-family="JetBrains Mono, Menlo, monospace">1.88</text>
+    <text x="436" y="194" font-size="13.5" fill="#c3cdde" font-family="JetBrains Mono, Menlo, monospace">2.75</text>
+    <text x="496" y="194" font-size="13.5" fill="#ec5b5b" font-family="JetBrains Mono, Menlo, monospace">▼ 1.84</text>
+  </g>
+  <!-- row 3 -->
+  <g>
+    <rect x="12" y="226" width="536" height="62" rx="10" fill="#111d33"/>
+    <text x="24" y="252" font-size="14" fill="#e8edf5" font-weight="700">Harbour City</text>
+    <text x="24" y="274" font-size="14" fill="#c3cdde">River Rangers</text>
+    <text x="250" y="264" font-size="14" fill="#f0b43c" font-weight="700" font-family="JetBrains Mono, Menlo, monospace">0</text>
+    <rect x="302" y="244" width="48" height="28" rx="7" fill="#1a2944"/>
+    <text x="326" y="263" font-size="13.5" fill="#e8edf5" text-anchor="middle" font-family="JetBrains Mono, Menlo, monospace">1.90</text>
+    <rect x="362" y="244" width="48" height="28" rx="7" fill="#1a2944"/>
+    <text x="386" y="263" font-size="13.5" fill="#e8edf5" text-anchor="middle" font-family="JetBrains Mono, Menlo, monospace">2.00</text>
+    <text x="436" y="264" font-size="13.5" fill="#c3cdde" font-family="JetBrains Mono, Menlo, monospace">2.25</text>
+    <text x="496" y="264" font-size="13.5" fill="#5fe0b8" font-family="JetBrains Mono, Menlo, monospace">▲ 1.97</text>
+  </g>
+  <!-- bet slip -->
+  <rect x="12" y="304" width="536" height="80" rx="12" fill="#f0b43c" fill-opacity=".1" stroke="#f0b43c" stroke-opacity=".5"/>
+  <text x="28" y="330" font-size="11.5" fill="#f0b43c" font-weight="700" letter-spacing=".06em">COUPON</text>
+  <text x="28" y="356" font-size="14" fill="#e8edf5" font-weight="700">Lions FC −0.25 @ 1.94</text>
+  <text x="28" y="374" font-size="12" fill="#93a3bd">Mise max. selon le marché</text>
+  <rect x="404" y="328" width="128" height="40" rx="10" fill="#19b88a"/>
+  <text x="468" y="353" font-size="14" fill="#06261c" text-anchor="middle" font-weight="800">Placer</text>
+</svg>

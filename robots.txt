@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://singbet.top/sitemap.xml
