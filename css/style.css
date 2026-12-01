@@ -393,3 +393,12 @@ figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
 .browser-cap { font-size: 13px; color: var(--muted); margin: 0 0 32px; }
 .browser-cap-dark { color: var(--muted-dark); }
 @media (max-width: 1100px) { .partner-badge { display: none; } }
+
+/* Access routes with step-by-step screenshots */
+.routes-stack { grid-template-columns: minmax(0, 1fr); }
+.routes-stack .steps li { padding-bottom: 24px; }
+.step-shot { margin: 12px 0 0; max-width: 760px; }
+.step-shot-narrow { max-width: 300px; }
+.step-shot a { display: block; }
+.step-shot img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.step-shot figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
