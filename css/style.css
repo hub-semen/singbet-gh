@@ -401,4 +401,3 @@ figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
 .step-shot-narrow { max-width: 300px; }
 .step-shot a { display: block; }
 .step-shot img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); box-shadow: var(--shadow); }
-.step-shot figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
