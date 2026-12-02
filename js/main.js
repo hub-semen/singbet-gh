@@ -129,6 +129,25 @@ document.querySelectorAll('[data-copy]').forEach((btn) => {
   });
 });
 
+// Screenshot lightbox: links keep working as plain image links when <dialog> is unsupported
+const lightbox = document.getElementById('lightbox');
+if (lightbox && typeof lightbox.showModal === 'function') {
+  const lbImg = lightbox.querySelector('img');
+  document.querySelectorAll('[data-lightbox]').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const thumb = link.querySelector('img');
+      lbImg.src = link.href;
+      lbImg.alt = thumb?.alt || '';
+      lightbox.showModal();
+    });
+  });
+  // Close on the button or a click outside the image
+  lightbox.addEventListener('click', (e) => {
+    if (e.target !== lbImg) lightbox.close();
+  });
+}
+
 const canObserve = 'IntersectionObserver' in window;
 
 // Fade-in blocks on scroll
