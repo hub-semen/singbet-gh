@@ -133,18 +133,20 @@ document.querySelectorAll('[data-copy]').forEach((btn) => {
 const lightbox = document.getElementById('lightbox');
 if (lightbox && typeof lightbox.showModal === 'function') {
   const lbImg = lightbox.querySelector('img');
+  const lbTitle = lightbox.querySelector('.lightbox-title');
   document.querySelectorAll('[data-lightbox]').forEach((link) => {
     link.addEventListener('click', (e) => {
       e.preventDefault();
       const thumb = link.querySelector('img');
       lbImg.src = link.href;
       lbImg.alt = thumb?.alt || '';
+      lbTitle.textContent = lbImg.alt;
       lightbox.showModal();
     });
   });
-  // Close on the button or a click outside the image
+  // Close on the button or a click on the backdrop (the dialog itself, outside the card)
   lightbox.addEventListener('click', (e) => {
-    if (e.target !== lbImg) lightbox.close();
+    if (e.target === lightbox || e.target.closest('.lightbox-close')) lightbox.close();
   });
 }
 
